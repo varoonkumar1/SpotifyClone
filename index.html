@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpotifyClone - Varoon Kumar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/utility.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body class="black">
+
+    <div class="container">
+        <div class="left black">
+            <div class="home grey round">
+                <div class="logo" style="display: flex; justify-content: space-between;">
+                    <img class=".white" src="img/logo.svg" alt="">
+                    <div class="back close" style="background-color: #171717; height: 30px; width: 30px;"><img
+                            src="img/close.svg" alt=""></div>
+                </div>
+                <ul>
+                    <li><img class=".white iconSize" src="img/home.svg" alt=""><a href="#">Home</a></li>
+                    <li><img class=".white iconSize" src="img/search.svg" alt=""><a href="#">Search</a></li>
+                </ul>
+            </div>
+            <div class="library round grey">
+                <div class="head">
+                    <img class="iconSize" src="img/playlist.svg" alt="">
+                    <span>Your Library</span>
+                </div>
+                <div class="main">
+                    <div class="playlist round">
+                        <h3>Create your first playlist</h3>
+                        <p>It's easy, we'll help you</p>
+                        <button>Create playlist</button>
+                    </div>
+                    <div class="playlist round">
+                        <h3>let's find some podcasts to follow</h3>
+                        <p>We'll keep you updated on new episodes</p>
+                        <button>Browse podcasts</button>
+                    </div>
+                </div>
+                <div class="foot">
+                    <div class="foot-text">
+                        <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
+                        <div><a href="https://www.spotify.com/jp/privacy/"><span>Privacy Center</span></a></div>
+                        <div><a href="https://www.spotify.com/jp/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                        </div>
+                        <div><a href="https://www.spotify.com/jp/legal/cookies-policy/"><span>Cookies</span></a></div>
+                        <div><a href="https://www.spotify.com/jp/legal/privacy-policy/#s3"><span>About Ads</span></a>
+                        </div>
+                        <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+                    </div>
+                    <button><img src="img/globe.svg" class="iconSize" alt=""> English</button>
+                </div>
+            </div>
+        </div>
+        <div class="right grey round m">
+            <div class="head">
+                <div style="display: flex; gap: 10px;">
+                    <div class="back hamburger"><img src="img/hamburger.svg" alt=""></div>
+                    <div class="back"><img src="img/back.svg" alt=""></div>
+                    <div class="next back"><img src="img/back.svg" style="transform: rotate(180deg);" alt=""></div>
+                </div>
+                <div class="btn" style="display: flex; gap: 10px;">
+                    <button class="signin">Sign up</button>
+                    <button class="login">Log in</button>
+                </div>
+            </div>
+            <div class="main">
+                <h2>Spotify Playlists</h2>
+                <div class="row">
+                    <button class="arrow left"><img src="img/back.svg" class="iconSize" alt=""></button>
+                    <button class="arrow right"><img src="img/back.svg" class="iconSize"
+                            style="transform: rotate(180deg); position: relative; left: 2px;" alt=""></button>
+                    <div id="cards" class="cards">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="playbar black">
+        <div class="playbarinside black">
+            <div class="song">
+                <img src="songs/Angry_(mood)/cover.jpg" alt="">
+                <span>
+                    <p>Angry Mood</p>
+                    <p>Calm your Anger</p>
+                </span>
+            </div>
+
+            <div class="songPlay">
+                <div class="btns">
+                    <div id="prev2" class="img">
+                        <svg data-encore-id="icon" role="img" aria-hidden="true" class="e-91000-icon e-91000-baseline"
+                            viewBox="0 0 16 16"
+                            style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <style>
+                                    path {
+                                        fill: #848484;
+                                    }
+                                </style>
+                            </defs>
+                            <path
+                                d="M3.3 1a.7.7 0 0 1 .7.7v5.15l9.95-5.744a.7.7 0 0 1 1.05.606v12.575a.7.7 0 0 1-1.05.607L4 9.149V14.3a.7.7 0 0 1-.7.7H1.7a.7.7 0 0 1-.7-.7V1.7a.7.7 0 0 1 .7-.7z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="play">
+                        <img style="width: 20px; position: relative; left: 1px;" src="img/playSpotify.svg" alt="">
+                    </div>
+                    <div id="next2" class="img">
+                        <svg data-encore-id="icon" role="img" aria-hidden="true" class="e-91000-icon e-91000-baseline"
+                            viewBox="0 0 16 16" style="height: 20px; width: 20px;" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <style>
+                                    path {
+                                        fill: #848484;
+                                    }
+                                </style>
+                            </defs>
+                            <path
+                                d="M12.7 1a.7.7 0 0 0-.7.7v5.15L2.05 1.107A.7.7 0 0 0 1 1.712v12.575a.7.7 0 0 0 1.05.607L12 9.149V14.3a.7.7 0 0 0 .7.7h1.6a.7.7 0 0 0 .7-.7V1.7a.7.7 0 0 0-.7-.7z">
+                            </path>
+                        </svg>
+                    </div>
+                </div>
+                <div class="songbar">
+                    <div class="currentTime">00:00</div>
+                    <div class="upperbar">
+                        <div class="bar">
+                            <div class="fillbar"></div>
+                            <div class="circle"></div>
+                        </div>
+                    </div>
+                    <div class="totalTime">00:00</div>
+                </div>
+            </div>
+
+            <div class="volume">
+                <img src="img/volume.svg" alt="">
+                <div class="upperbar">
+                    <div class="volbar bar">
+                        <div class="fillbar"></div>
+                        <div class="circle"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hiddenbar">
+            <div class="fillbar"></div>
+        </div>
+    </div>
+    <div class="full">
+        <div class="down"><img src="img/down.svg" alt=""></div>
+        <div class="inside">
+            <div class="song">
+                <img src="songs/Angry_(mood)/cover.jpg" alt="">
+            </div>
+            <span>
+                <p>Angry Mood</p>
+                <p>Calm your Anger</p>
+            </span>
+            <div class="songPlay">
+                <div class="songbar">
+                    <div class="upperbar">
+                        <div class="bar">
+                            <div class="fillbar"></div>
+                            <div class="circle"></div>
+                        </div>
+                    </div>
+                    <div class="time">
+                        <div class="currentTime">00:00</div>
+                        <div class="totalTime">00:00</div>
+                    </div>
+                </div>
+                <div class="btns">
+                    <div id="prev" class="img">
+                        <svg data-encore-id="icon" role="img" aria-hidden="true" class="e-91000-icon e-91000-baseline"
+                            viewBox="0 0 16 16"
+                            style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <style>
+                                    path {
+                                        fill: white;
+                                    }
+                                </style>
+                            </defs>
+                            <path
+                                d="M3.3 1a.7.7 0 0 1 .7.7v5.15l9.95-5.744a.7.7 0 0 1 1.05.606v12.575a.7.7 0 0 1-1.05.607L4 9.149V14.3a.7.7 0 0 1-.7.7H1.7a.7.7 0 0 1-.7-.7V1.7a.7.7 0 0 1 .7-.7z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="playbtn">
+                        <img style="width: 30px; position: relative; left: 2px;" src="img/playSpotify.svg" alt="">
+                    </div>
+                    <div id="next" class="img">
+                        <svg data-encore-id="icon" role="img" aria-hidden="true" class="e-91000-icon e-91000-baseline"
+                            viewBox="0 0 16 16" style="" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <style>
+                                    path {
+                                        fill: white;
+                                    }
+                                </style>
+                            </defs>
+                            <path
+                                d="M12.7 1a.7.7 0 0 0-.7.7v5.15L2.05 1.107A.7.7 0 0 0 1 1.712v12.575a.7.7 0 0 0 1.05.607L12 9.149V14.3a.7.7 0 0 0 .7.7h1.6a.7.7 0 0 0 .7-.7V1.7a.7.7 0 0 0-.7-.7z">
+                            </path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="volume">
+            <img src="img/volume.svg" alt="">
+            <div class="upperbar">
+                <div class="volbar bar">
+                    <div class="fillbar"></div>
+                    <div class="circle"></div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

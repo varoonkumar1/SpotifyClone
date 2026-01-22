@@ -1,0 +1,20 @@
+.grey{
+    background-color: #121212;
+}
+.black{
+    background-color: black;
+    color: white;
+}
+.round{
+    border-radius: 6px;
+}
+.white{
+    filter: invert(1);
+}
+.iconSize{
+    width: 18px;
+    height: auto;
+}
+.m{
+    margin: 8px;
+}
